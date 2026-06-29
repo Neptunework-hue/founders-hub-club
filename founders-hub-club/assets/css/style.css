@@ -1,0 +1,109 @@
+body {
+  background: #0B0B0B;
+  color: #fff;
+  font-family: 'Poppins', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 3rem;
+  background: #0B0B0B;
+}
+.logo {
+  font-size: 2rem;
+  color: #FFD700;
+  font-weight: 600;
+}
+nav a {
+  color: #fff;
+  margin-left: 2rem;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+nav a.btn {
+  padding: 0.5rem 1.2rem;
+  border-radius: 25px;
+  border: 2px solid #FFD700;
+  margin-left: 1rem;
+  transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+}
+nav a.gold {
+  background: #FFD700;
+  color: #0B0B0B;
+  border: none;
+  box-shadow: 0 0 10px #FFD70055;
+}
+nav a.gold-outline:hover, nav a.gold:hover {
+  background: #fff;
+  color: #FFD700;
+  box-shadow: 0 0 20px #FFD70099;
+}
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4rem 3rem 2rem 3rem;
+  background: linear-gradient(120deg, #0B0B0B 80%, #FFD70022 100%);
+}
+.hero-content h1 {
+  font-size: 2.5rem;
+  color: #FFD700;
+  margin-bottom: 2rem;
+}
+.hero-buttons .btn {
+  margin-right: 1rem;
+  font-size: 1.1rem;
+}
+.hero-3d img {
+  width: 320px;
+  filter: drop-shadow(0 0 30px #FFD70055);
+}
+.trusted {
+  text-align: center;
+  padding: 2rem 0;
+  background: #181818;
+}
+.trusted h2 {
+  color: #FFD700;
+  margin-bottom: 1rem;
+}
+.logos img {
+  height: 40px;
+  margin: 0 1.5rem;
+  opacity: 0.8;
+  transition: opacity 0.2s;
+}
+.logos img:hover {
+  opacity: 1;
+}
+section.fade-in {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s, transform 0.8s;
+  padding: 2rem 3rem;
+}
+section.fade-in.visible {
+  opacity: 1;
+  transform: none;
+}
+footer {
+  background: #181818;
+  color: #FFD700;
+  text-align: center;
+  padding: 1.5rem 0;
+  margin-top: 2rem;
+}
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+  .hero-3d img {
+    width: 220px;
+    margin-top: 2rem;
+  }
+} 

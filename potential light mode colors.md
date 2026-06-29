@@ -1,0 +1,2 @@
+--bg-color: #232324;
+      --accent-gold: #BFA46F;
